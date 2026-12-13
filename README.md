@@ -1,0 +1,39 @@
+# Weapon Holstering
+
+[![Total Downloads](https://img.shields.io/github/downloads/Tosox/SPT-WeaponHolstering/total.svg?label=Downloads%20(All%20Time))](https://github.com/Tosox/SPT-WeaponHolstering/releases)
+[![Latest Release Downloads](https://img.shields.io/github/downloads/Tosox/SPT-WeaponHolstering/latest/total.svg?label=Downloads%20(Latest%20Release))](https://github.com/Tosox/SPT-WeaponHolstering/releases/latest)
+
+## 📜 Description
+
+**Weapon Holstering** is a mod for *Single Player Tarkov* that lets you put your weapon away and walk with empty hands.
+
+## ✨ Features
+
+* Press the key of the weapon you are holding again to holster it
+* On weapons with an underbarrel launcher that key keeps toggling the launcher, use the holster key for those
+* Optional holster key that puts the weapon away and brings the same one back on the next press
+
+## 📁 Installation
+
+* Download the latest release
+* Copy the `BepInEx` folder into your SPT folder
+* Start the game
+
+## ⚙️ Configuration
+
+| Setting | Default | Description |
+| --- | --- | --- |
+| `Holster key` | None | Puts the weapon away; press again to bring it back |
+| `Holster with weapon key` | `true` | Pressing the key of the weapon already in hands puts it away, except for weapons with an underbarrel launcher |
+
+## 📝 Changelog
+
+You can check out the latest changes in [`CHANGELOG.md`](CHANGELOG.md).
+
+## 📷 Preview
+
+<img src="readme-res/preview.gif" alt="preview" width="500"/>
+
+## 📄 License
+
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.

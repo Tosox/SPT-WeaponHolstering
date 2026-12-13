@@ -1,0 +1,34 @@
+// spt-reflection 4.1.6.0 - what MinRef kept for the consumers. Generated; do not edit.
+// Not under MinRef's GPL (its LICENSE-EXCEPTION); what is kept of spt-reflection stays under its owner's terms.
+
+class Microsoft.CodeAnalysis.EmbeddedAttribute : System.Attribute
+  method   System.Void Microsoft.CodeAnalysis.EmbeddedAttribute::.ctor()
+
+class SPT.Reflection.MyPluginInfo : System.Object
+  field    System.String SPT.Reflection.MyPluginInfo::PLUGIN_GUID
+  field    System.String SPT.Reflection.MyPluginInfo::PLUGIN_NAME
+  field    System.String SPT.Reflection.MyPluginInfo::PLUGIN_VERSION
+
+class SPT.Reflection.Patching.ModulePatch : System.Object
+  method   System.Reflection.MethodBase SPT.Reflection.Patching.ModulePatch::GetTargetMethod()
+  method   System.Void SPT.Reflection.Patching.ModulePatch::.ctor()
+  method   System.Void SPT.Reflection.Patching.ModulePatch::.ctor(System.String)
+  method   System.Void SPT.Reflection.Patching.ModulePatch::Disable()
+  method   System.Void SPT.Reflection.Patching.ModulePatch::Enable()
+  property BepInEx.Logging.ManualLogSource SPT.Reflection.Patching.ModulePatch::Logger()
+  property System.Boolean SPT.Reflection.Patching.ModulePatch::IsActive()
+  property System.Boolean SPT.Reflection.Patching.ModulePatch::IsManaged()
+  property System.Reflection.MethodBase SPT.Reflection.Patching.ModulePatch::TargetMethod()
+  property System.String SPT.Reflection.Patching.ModulePatch::HarmonyId()
+
+class SPT.Reflection.Patching.PatchPrefixAttribute : System.Attribute
+  method   System.Void SPT.Reflection.Patching.PatchPrefixAttribute::.ctor()
+
+class System.Runtime.CompilerServices.NullableAttribute : System.Attribute
+  method   System.Void System.Runtime.CompilerServices.NullableAttribute::.ctor(System.Byte)
+
+class System.Runtime.CompilerServices.NullableContextAttribute : System.Attribute
+  method   System.Void System.Runtime.CompilerServices.NullableContextAttribute::.ctor(System.Byte)
+
+class System.Runtime.CompilerServices.RefSafetyRulesAttribute : System.Attribute
+  method   System.Void System.Runtime.CompilerServices.RefSafetyRulesAttribute::.ctor(System.Int32)

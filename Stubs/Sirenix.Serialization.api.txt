@@ -1,0 +1,36 @@
+// Sirenix.Serialization 1.0.0.0 - what MinRef kept for the consumers. Generated; do not edit.
+// Not under MinRef's GPL (its LICENSE-EXCEPTION); what is kept of Sirenix.Serialization stays under its owner's terms.
+
+class Sirenix.OdinInspector.SerializedMonoBehaviour : UnityEngine.MonoBehaviour, UnityEngine.ISerializationCallbackReceiver, Sirenix.Serialization.ISupportsPrefabSerialization
+
+class Sirenix.Serialization.FormatterEmitter : System.Object
+  field    System.String Sirenix.Serialization.FormatterEmitter::PRE_EMITTED_ASSEMBLY_NAME
+  field    System.String Sirenix.Serialization.FormatterEmitter::RUNTIME_EMITTED_ASSEMBLY_NAME
+
+interface Sirenix.Serialization.ISupportsPrefabSerialization
+
+class Sirenix.Serialization.JsonConfig : System.Object
+  field    System.String Sirenix.Serialization.JsonConfig::EXTERNAL_GUID_REF_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::EXTERNAL_INDEX_REF_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::EXTERNAL_STRING_REF_SIG_FIXED
+  field    System.String Sirenix.Serialization.JsonConfig::EXTERNAL_STRING_REF_SIG_OLD
+  field    System.String Sirenix.Serialization.JsonConfig::ID_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::INTERNAL_REF_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::PRIMITIVE_ARRAY_CONTENT_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::PRIMITIVE_ARRAY_LENGTH_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::REGULAR_ARRAY_CONTENT_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::REGULAR_ARRAY_LENGTH_SIG
+  field    System.String Sirenix.Serialization.JsonConfig::TYPE_SIG
+
+class Sirenix.Serialization.RegisterDictionaryKeyPathProviderAttribute : System.Attribute
+  method   System.Void Sirenix.Serialization.RegisterDictionaryKeyPathProviderAttribute::.ctor(System.Type)
+
+class Sirenix.Serialization.RegisterFormatterAttribute : System.Attribute
+  method   System.Void Sirenix.Serialization.RegisterFormatterAttribute::.ctor(System.Type,System.Int32)
+  method   System.Void Sirenix.Serialization.RegisterFormatterAttribute::.ctor(System.Type,System.Type,System.Int32)
+
+class Sirenix.Serialization.RegisterFormatterLocatorAttribute : System.Attribute
+  method   System.Void Sirenix.Serialization.RegisterFormatterLocatorAttribute::.ctor(System.Type,System.Int32)
+
+class Sirenix.Serialization.SerializationNodeDataReaderWriterConfig : System.Object
+  field    System.String Sirenix.Serialization.SerializationNodeDataReaderWriterConfig::NodeIdSeparator

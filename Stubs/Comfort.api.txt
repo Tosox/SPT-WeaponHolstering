@@ -1,0 +1,18 @@
+// Comfort 1.0.0.4 - what MinRef kept for the consumers. Generated; do not edit.
+// Not under MinRef's GPL (its LICENSE-EXCEPTION); what is kept of Comfort stays under its owner's terms.
+
+class Comfort.Common.Callback`1 : System.MulticastDelegate
+  method   System.IAsyncResult Comfort.Common.Callback`1::BeginInvoke(Comfort.Common.Result`1<T>,System.AsyncCallback,System.Object)
+  method   System.Void Comfort.Common.Callback`1::.ctor(System.Object,System.IntPtr)
+  method   System.Void Comfort.Common.Callback`1::EndInvoke(System.IAsyncResult)
+  method   System.Void Comfort.Common.Callback`1::Invoke(Comfort.Common.Result`1<T>)
+
+struct Comfort.Common.Result`1
+  field    System.Int32 Comfort.Common.Result`1::<ErrorCode>k__BackingField
+  field    System.String Comfort.Common.Result`1::<Error>k__BackingField
+  field    T Comfort.Common.Result`1::<Value>k__BackingField
+  property System.Boolean Comfort.Common.Result`1::Succeed()
+
+class Comfort.Common.Singleton`1 : System.Object
+  property System.Boolean Comfort.Common.Singleton`1::Instantiated()
+  property T Comfort.Common.Singleton`1::Instance()

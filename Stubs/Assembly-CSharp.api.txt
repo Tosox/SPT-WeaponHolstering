@@ -1,0 +1,1408 @@
+// Assembly-CSharp 0.0.0.0 - what MinRef kept for the consumers. Generated; do not edit.
+// Not under MinRef's GPL (its LICENSE-EXCEPTION); what is kept of Assembly-CSharp stays under its owner's terms.
+
+class AIUtility : System.Object
+  field    System.Int32 AIUtility::DIRS_COUNT
+
+class AppEnvironment : System.Object
+  field    System.String AppEnvironment::DEFAULT_BACKEND_URL
+
+class Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames : System.Object
+  field    System.String Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames::BAKER
+  field    System.String Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames::COMBINED_CALC
+  field    System.String Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames::DIFFRACTION_CALC
+  field    System.String Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames::REFLECTION_CALC
+  field    System.String Audio.SpatialSystem.SpatialAudioCalculator.AudioModuleNames::TRANSMISSION_CALC
+
+class Audio.SpatialSystem.SpatialAudioCalculator.TransmissionCalculatorUtils : System.Object
+  field    System.Single Audio.SpatialSystem.SpatialAudioCalculator.TransmissionCalculatorUtils::TWO_PI
+
+class Audio.SpatialSystem.Utils.SoundOcclusionUtils : System.Object
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::DEFAULT_OCCLUSION_FREQUENCY
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::FULL_OCCLUSION_FREQUENCY
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::LOWER_OCCLUSION_FREQUENCY
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::MIN_OCCLUSION_EFFECT_THRESHOLD
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::UPPER_OCCLUSION_FREQUENCY
+  field    System.Single Audio.SpatialSystem.Utils.SoundOcclusionUtils::WALL_OCCLUSION_FREQUENCY
+
+class BitPacking.HexHelper : System.Object
+  field    System.String BitPacking.HexHelper::Alphabet
+
+class BossSanitar : System.Object
+  field    System.Int32 BossSanitar::int_0
+  field    System.Int32 BossSanitar::int_1
+  field    System.Int32 BossSanitar::int_2
+
+class BotInternalSettingsController : System.Object
+  field    System.String BotInternalSettingsController::corePath
+  field    System.String BotInternalSettingsController::corePathPve
+
+class BuildInfo : System.Object
+  field    System.String BuildInfo::string_0
+
+class CDebug : System.Object
+  field    System.String CDebug::CHUNK_FORMAT
+  field    System.String CDebug::GREEN_CHUNK
+  field    System.String CDebug::ORANGE_CHUNK
+  field    System.String CDebug::RED_CHUNK
+
+class DriveAnalyzing.DriveAnalyzer : System.Object
+  field    System.Int32 DriveAnalyzing.DriveAnalyzer::IOCtlStorageQueryProperty
+  field    System.UInt32 DriveAnalyzing.DriveAnalyzer::FileAttributeNormal
+  field    System.UInt32 DriveAnalyzing.DriveAnalyzer::FileShareRead
+  field    System.UInt32 DriveAnalyzing.DriveAnalyzer::FileShareWrite
+  field    System.UInt32 DriveAnalyzing.DriveAnalyzer::OpenExisting
+
+class EFT.ActiveHeadphones.Extensions : System.Object
+  field    System.String EFT.ActiveHeadphones.Extensions::DEFAULT_TEMPLATE_NAME
+
+class EFT.AssetsEnvironment : System.Object
+  field    System.String EFT.AssetsEnvironment::BUNDLE_EXTENSION
+  field    System.String EFT.AssetsEnvironment::ModelsFolder
+  field    System.String EFT.AssetsEnvironment::STREAMING_ASSETS_DIR_NAME
+  field    System.String EFT.AssetsEnvironment::ScenesFolder
+
+class EFT.AudioUtils : System.Object
+  field    System.Single EFT.AudioUtils::DECIBEL_SCALE_FACTOR
+  field    System.Single EFT.AudioUtils::MAX_DB
+  field    System.Single EFT.AudioUtils::MIN_DB
+  field    System.Single EFT.AudioUtils::SOUND_SPEED_MS
+
+class EFT.Ballistics.BallisticsCalculatorConstants : System.Object
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::CHANCE_DEVIATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::CHANCE_FRAGMENTATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::CHANCE_PENETRATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::CHANCE_RICOCHET_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::DAMAGE_FRAGMENTATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::DAMAGE_RICOCHET_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::PENETRATION_FRAGMENTATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::PENETRATION_RICOCHET_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::SPEED_FRAGMENTATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::SPEED_PENETRATION_PENALTY
+  field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::SPEED_RICOCHET_PENALTY
+
+class EFT.BotAmountExtensions : System.Object
+  field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_EMPTY
+  field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_HIGH
+  field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_HORDE
+  field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_LOW
+  field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_MEDIUM
+
+class EFT.ClientRequestErrorHandler : System.Object
+  field    System.String EFT.ClientRequestErrorHandler::AUTH_ERROR_HEADER
+  field    System.String EFT.ClientRequestErrorHandler::AUTH_ERROR_MESSAGE
+  field    System.String EFT.ClientRequestErrorHandler::FORCE_LOGOUT_MESSAGE
+  field    System.String EFT.ClientRequestErrorHandler::SESSION_LOST_MESSAGE
+  field    System.String EFT.ClientRequestErrorHandler::SYSTEM_MESSAGE_HEADER
+  field    System.String EFT.ClientRequestErrorHandler::TRADER_DISABLED_MESSAGE
+  field    System.String EFT.ClientRequestErrorHandler::VERSION_OUTDATED_HEADER
+  field    System.String EFT.ClientRequestErrorHandler::VERSION_OUTDATED_MESSAGE
+
+class EFT.CommonPrefs : System.Object
+  field    System.String EFT.CommonPrefs::BARTER_AUTO_FILL_KEY
+  field    System.String EFT.CommonPrefs::CHAT_SOUND_STATE
+  field    System.String EFT.CommonPrefs::HIDEOUT_FIRST_PERSON_INFO
+  field    System.String EFT.CommonPrefs::OFFER_SAVED_POSITION_KEY
+  field    System.String EFT.CommonPrefs::PVE_FIRST_TIME
+  field    System.String EFT.CommonPrefs::QUEST_LIST_SHOW_LOCKED_KEY
+  field    System.String EFT.CommonPrefs::TUE_LOGIN_FIRST_TIME
+  field    System.String EFT.CommonPrefs::VOIP_FIRST_MESSAGE_SHOWN
+
+class EFT.DateTimeExtensions : System.Object
+  field    System.Int32 EFT.DateTimeExtensions::SECONDS_IN_DAY
+  field    System.Int32 EFT.DateTimeExtensions::SECONDS_IN_HOUR
+  field    System.Int32 EFT.DateTimeExtensions::SECONDS_IN_MINUTE
+
+class EFT.Development.ProfileStorage : System.Object
+  field    System.String EFT.Development.ProfileStorage::MAIN_PROFILE
+  field    System.String EFT.Development.ProfileStorage::MAIN_PROFILE_IN_FOLDER
+
+class EFT.ErrorHandlingUtils : System.Object
+  field    System.String EFT.ErrorHandlingUtils::HTTP_ERROR_PREFIX
+
+class EFT.ExplosionSharedMethods : System.Object
+  field    System.Int32 EFT.ExplosionSharedMethods::GIZMOS_DURATION
+  field    System.Int32 EFT.ExplosionSharedMethods::MAX_FRAGMENTS
+  field    System.Int32 EFT.ExplosionSharedMethods::MAX_FRAGMENTS_PER_FRAME
+
+class EFT.FirearmControllerSharedMethods : System.Object
+  field    System.Single EFT.FirearmControllerSharedMethods::MIN_CONTUSION_TIME
+
+class EFT.Game.Spawning.GroundHelper : System.Object
+  field    System.Single EFT.Game.Spawning.GroundHelper::Tolerance
+
+interface EFT.Game.Spawning.IPlayersCollection : System.Collections.Generic.IEnumerable`1<EFT.IPlayer>, System.Collections.IEnumerable
+
+class EFT.Game.Spawning.SpawnColliderHelper : System.Object
+  field    System.Single EFT.Game.Spawning.SpawnColliderHelper::TOLERANCE
+
+class EFT.GameWorld : UnityEngine.MonoBehaviour, EFT.IGameLevel, EFT.Game.Spawning.IPlayersCollection, System.Collections.Generic.IEnumerable`1<EFT.IPlayer>, System.Collections.IEnumerable, System.IDisposable, EFT.SynchronizableObjects.ISyncEnvironment
+  field    EFT.Player EFT.GameWorld::MainPlayer
+
+class EFT.GameWorldPacketExtension : System.Object
+  field    System.Int32 EFT.GameWorldPacketExtension::LOW_PRIORITY_LIMIT
+  field    System.Int32 EFT.GameWorldPacketExtension::MAX_ARTILLERY_COUNT_FOR_SYNC
+  field    System.Int32 EFT.GameWorldPacketExtension::MAX_GRENADE_COUNT_FOR_SYNC
+  field    System.Int32 EFT.GameWorldPacketExtension::MAX_LOOT_COUNT_FOR_SYNC
+  field    System.Int32 EFT.GameWorldPacketExtension::_maxCorpseCountForSync
+
+interface EFT.HealthSystem.IBaseHealthController
+
+interface EFT.HealthSystem.IHealthController : EFT.HealthSystem.IBaseHealthController
+  property System.Boolean EFT.HealthSystem.IHealthController::IsAlive()
+
+class EFT.Hideout.Constants : System.Object
+  field    System.String EFT.Hideout.Constants::ERROR_TEXT_FORMAT
+  field    System.String EFT.Hideout.Constants::ITEMS_COUNT_TEXT_FORMAT
+  field    System.String EFT.Hideout.Constants::ITEMS_REQUIRED_NUMBER_TEXT_FORMAT
+  field    System.String EFT.Hideout.Constants::MAIN_TEXT_COLOR
+  field    System.String EFT.Hideout.Constants::SECONDARY_TEXT_COLOR
+
+interface EFT.IAddHandler : EFT.IItemRelatedView
+
+interface EFT.ICompassController
+
+interface EFT.IEmptyHandsController : EFT.IHandsController, EFT.ICompassController
+
+interface EFT.IGameLevel
+
+interface EFT.IHandsController
+
+interface EFT.IItemRelatedView
+
+interface EFT.IPlayer
+
+interface EFT.IPlayerInputTranslator
+
+interface EFT.IRemoveHandler : EFT.IItemRelatedView
+
+interface EFT.ISetInHandsHandler : EFT.IItemRelatedView
+
+class EFT.Impostors.ImpostorTextureParams : System.Object
+  field    System.Int32 EFT.Impostors.ImpostorTextureParams::MipmapCount
+
+class EFT.InGameBundles : System.Object
+  field    System.String EFT.InGameBundles::AIRDROP_LANDING_SOUNDS_BUNDLE
+  field    System.String EFT.InGameBundles::ARENA_GUARD_1
+  field    System.String EFT.InGameBundles::ARENA_GUARD_2
+  field    System.String EFT.InGameBundles::ARTILLERY_SHELLING_SOUNDS_SO_BUNDLE
+  field    System.String EFT.InGameBundles::AUDIO_SHOT_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_1
+  field    System.String EFT.InGameBundles::BEAR_1_ENG
+  field    System.String EFT.InGameBundles::BEAR_2
+  field    System.String EFT.InGameBundles::BEAR_2_ENG
+  field    System.String EFT.InGameBundles::BEAR_3
+  field    System.String EFT.InGameBundles::BEAR_4
+  field    System.String EFT.InGameBundles::BEAR_BLACK_LYNX_HANDS
+  field    System.String EFT.InGameBundles::BEAR_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_FEET_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_FSB_FAST_RESPONSE_HANDS
+  field    System.String EFT.InGameBundles::BEAR_GHOSTMARKSMAN_HANDS
+  field    System.String EFT.InGameBundles::BEAR_HANDS_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_HEAD_0_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_HEAD_1_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::BEAR_POLEVOI_HANDS
+  field    System.String EFT.InGameBundles::BEAR_TSHIRT_BLACK_HANDS
+  field    System.String EFT.InGameBundles::BOSSBULLY
+  field    System.String EFT.InGameBundles::BOSSGLUHAR
+  field    System.String EFT.InGameBundles::BOSSPRIEST
+  field    System.String EFT.InGameBundles::BOSSSANITAR
+  field    System.String EFT.InGameBundles::BOSSWARRIOR
+  field    System.String EFT.InGameBundles::BOSS_AGRO_TAGILLA
+  field    System.String EFT.InGameBundles::BOSS_BIG_PIPE
+  field    System.String EFT.InGameBundles::BOSS_BIRD_EYE
+  field    System.String EFT.InGameBundles::BOSS_KABAN
+  field    System.String EFT.InGameBundles::BOSS_KILLA
+  field    System.String EFT.InGameBundles::BOSS_KILLA_BODY
+  field    System.String EFT.InGameBundles::BOSS_KILLA_FEET
+  field    System.String EFT.InGameBundles::BOSS_KILLA_HEAD
+  field    System.String EFT.InGameBundles::BOSS_KNIGHT
+  field    System.String EFT.InGameBundles::BOSS_KOLLONTAY
+  field    System.String EFT.InGameBundles::BOSS_PARTIZAN
+  field    System.String EFT.InGameBundles::BOSS_STURMAN
+  field    System.String EFT.InGameBundles::BOSS_TAGILLA
+  field    System.String EFT.InGameBundles::BOSS_ZOMBIE_TAGILLA
+  field    System.String EFT.InGameBundles::BossKabanControllersBundle
+  field    System.String EFT.InGameBundles::CAMERA_CONTAINER_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::CharacterAnimationsBundle
+  field    System.String EFT.InGameBundles::ControllersBundle
+  field    System.String EFT.InGameBundles::DEFAULT_BALLISTIC_COLLIDER
+  field    System.String EFT.InGameBundles::EFFECTS_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::FIRST_PERSON_PLAYER_HEARING_SETTINGS
+  field    System.String EFT.InGameBundles::FastControllersBundle
+  field    System.String EFT.InGameBundles::ITEM_DROP_SOUNDS_BUNDLE
+  field    System.String EFT.InGameBundles::ITEM_SOUNDS
+  field    System.String EFT.InGameBundles::KabanRootMotionBundle
+  field    System.String EFT.InGameBundles::PATRON_RSP_BLUE
+  field    System.String EFT.InGameBundles::PATRON_RSP_GREEN
+  field    System.String EFT.InGameBundles::PATRON_RSP_NY
+  field    System.String EFT.InGameBundles::PATRON_RSP_RED
+  field    System.String EFT.InGameBundles::PATRON_RSP_WHITE
+  field    System.String EFT.InGameBundles::PATRON_RSP_YELLOW
+  field    System.String EFT.InGameBundles::PHRASES
+  field    System.String EFT.InGameBundles::PLAYER_MOVEMENT_SOUNDS_BUNDLE
+  field    System.String EFT.InGameBundles::PLAYER_SIMPLE_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::PLAYER_SPRING_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::PLAYER_WEAPON_SOUNDS_BUNDLE
+  field    System.String EFT.InGameBundles::PRECIPITATION_SOUND_STORAGE_SO_BUNDLE
+  field    System.String EFT.InGameBundles::PlayerRootMotionBundle
+  field    System.String EFT.InGameBundles::SCAV_1
+  field    System.String EFT.InGameBundles::SCAV_2
+  field    System.String EFT.InGameBundles::SCAV_3
+  field    System.String EFT.InGameBundles::SCAV_4
+  field    System.String EFT.InGameBundles::SCAV_5
+  field    System.String EFT.InGameBundles::SCAV_6
+  field    System.String EFT.InGameBundles::SCAV_ELITE_BODY
+  field    System.String EFT.InGameBundles::SCAV_ELITE_FEET
+  field    System.String EFT.InGameBundles::SimpleCharacterAnimationsBundle
+  field    System.String EFT.InGameBundles::SimpleWeaponAnimationsBundle
+  field    System.String EFT.InGameBundles::SpiritCharacterAnimationsBundle
+  field    System.String EFT.InGameBundles::SpiritWeaponAnimationsBundle
+  field    System.String EFT.InGameBundles::TRIPWIRE_SOUND_STORAGE_SO_BUNDLE
+  field    System.String EFT.InGameBundles::USEC_1
+  field    System.String EFT.InGameBundles::USEC_2
+  field    System.String EFT.InGameBundles::USEC_3
+  field    System.String EFT.InGameBundles::USEC_4
+  field    System.String EFT.InGameBundles::USEC_5
+  field    System.String EFT.InGameBundles::USEC_6
+  field    System.String EFT.InGameBundles::USEC_7
+  field    System.String EFT.InGameBundles::USEC_AGRESSOR_PARKA_HANDS
+  field    System.String EFT.InGameBundles::USEC_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::USEC_BODY_FEET_NAME
+  field    System.String EFT.InGameBundles::USEC_COMBATSHIRT_HANDS
+  field    System.String EFT.InGameBundles::USEC_COMMANDO_HANDS
+  field    System.String EFT.InGameBundles::USEC_HANDS_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::USEC_HEAD_1_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::USEC_HEAD_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::USEC_ORC_PCU_HANDS
+  field    System.String EFT.InGameBundles::USEC_SOFTSHELL_HANDS
+  field    System.String EFT.InGameBundles::WEAPON_EMPTY_HANDS_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD1_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD1_FEET_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD1_HEAD_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD2_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD2_FEET_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD2_HEAD_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD3_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD3_HEAD_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_BODY_FIRSTHANDS_1_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_BODY_FIRSTHANDS_2_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_BODY_FIRSTHANDS_3_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_BODY_FIRSTHANDS_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_DEALMAKER_BODY
+  field    System.String EFT.InGameBundles::WILD_DEALMAKER_FEET
+  field    System.String EFT.InGameBundles::WILD_DEALMAKER_HEAD
+  field    System.String EFT.InGameBundles::WILD_FEET_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_HEAD_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_SECURITY1_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_SECURITY2_BODY_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WILD_SECURITY_FEET_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::WeaponAnimationsBundle
+  field    System.String EFT.InGameBundles::ZOMBIE_FAST
+  field    System.String EFT.InGameBundles::ZOMBIE_GENERIC
+  field    System.String EFT.InGameBundles::ZOMBIE_MEDIUM
+  field    System.String EFT.InGameBundles::ZOMBIE_SIMPLE_BUNDLE_NAME
+  field    System.String EFT.InGameBundles::ZombieControllersBundle
+  field    System.String EFT.InGameBundles::ZombieFastControllersBundle
+  field    System.String EFT.InGameBundles::ZombieRootMotionBundle
+  field    System.String EFT.InGameBundles::ZombieSimpleControllersBundle
+  field    System.String EFT.InGameBundles::ZombieSpiritControllersBundle
+  field    System.String EFT.InGameBundles::item_equipment_backpack
+  field    System.String EFT.InGameBundles::item_equipment_usec_vest
+  field    System.String EFT.InGameBundles::weapon_colt_m4a1_556x45_container
+
+class EFT.InGameResources : System.Object
+  field    System.String EFT.InGameResources::BASE_CAMERA_OPTIC_PREFAB_PATH
+  field    System.String EFT.InGameResources::PLAYER_CAMERA
+
+enum EFT.InputSystem.ECommand
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::BeginInteracting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::BeginSpecialInteracting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::BlindShootEnd
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ChamberUnload
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ChangePointOfView
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ChangeScope
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ChangeScopeMagnification
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ChangeWeaponMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::CheckAmmo
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::CheckChamber
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::CheckFireMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DecreaseWalkSpeed
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DisplayTimer
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DisplayTimerAndExits
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF1
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF10
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF11
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF12
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF2
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF3
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF4
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF5
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF6
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF7
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF8
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DoubleF9
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::DropBackpack
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndAlternativeShooting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndAnimBlindFireAbove
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndAnimBlindFireRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndBreathing
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndInteracting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndLeanLeft
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndLeanRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndShooting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndSpecialInteracting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndSprinting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::EndWalk
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::Enter
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::Escape
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ExamineWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ExitPinLockMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F1
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F10
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F11
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F12
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F2
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F3
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F4
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F5
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F6
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F7
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F8
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::F9
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::FinishHighThrow
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::FinishLowThrow
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::FoldStock
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ForceAutoWeaponMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::Jump
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::LeanLeftSlow
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::LeftStanceToggle
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::MakeScreenshot
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::MumbleDropdownHide
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::MumbleEnd
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::MumbleToggle
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::NextGrenadeStage
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::NextMagazine
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::NextTacticalDevice
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::NextWalkPose
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::None
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::OpticCalibrationSwitchDown
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::OpticCalibrationSwitchUp
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot0
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot4
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot5
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot6
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot7
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot8
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressSlot9
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PressThrowGrenade
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PreviousMagazine
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::PreviousWalkPose
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::QuickKnifeKick
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::QuickMumbleStart
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::QuickReloadWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::QuickSelectSecondaryWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ReleaseTactical
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ReloadWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ResetLookDirection
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::RestorePose
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ReturnFromLeftStep
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ReturnFromRightStep
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ScopeZoomIn
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ScopeZoomOut
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ScrollNext
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ScrollPrevious
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot0
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot4
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot5
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot6
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot7
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot8
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFastSlot9
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectFirstPrimaryWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectKnife
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectSecondPrimaryWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SelectSecondaryWeapon
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SetLeftStance
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ShowConsole
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::StopTalk
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::SwitchHeadLight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ThrowGrenade
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ThrowItem
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleAlternativeShooting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleAnimBlindFireAbove
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleAnimBlindFireRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleBipods
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleBlindAbove
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleBlindRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleBreathing
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleDuck
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleGoggles
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleHeadLight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleInfo
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleInventory
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleLeanLeft
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleLeanRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleLockMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleMumbleDropdown
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::TogglePinMode
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleProne
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleShooting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleSpeed
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleSprinting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleStepLeft
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleStepRight
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleTacticalDevice
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleTacticalInteraction
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleTalk
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleVoip
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::ToggleWalk
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::TryHighThrow
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::TryLowThrow
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::UnloadMagazine
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::Vaulting
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::VaultingEnd
+  field    EFT.InputSystem.ECommand EFT.InputSystem.ECommand::WeaponMounting
+  field    System.Int32 EFT.InputSystem.ECommand::value__
+
+class EFT.InputSystem.InputNode : EFT.InputSystem.InputNodeAbstract
+
+enum EFT.InputSystem.InputNode/ETranslateResult
+  field    EFT.InputSystem.InputNode/ETranslateResult EFT.InputSystem.InputNode/ETranslateResult::Block
+  field    EFT.InputSystem.InputNode/ETranslateResult EFT.InputSystem.InputNode/ETranslateResult::BlockAll
+  field    EFT.InputSystem.InputNode/ETranslateResult EFT.InputSystem.InputNode/ETranslateResult::Ignore
+  field    System.Int32 EFT.InputSystem.InputNode/ETranslateResult::value__
+
+class EFT.InputSystem.InputNodeAbstract : Sirenix.OdinInspector.SerializedMonoBehaviour
+
+class EFT.InventoryLogic.CompoundItem : EFT.InventoryLogic.ContainerCollection, EFT.InventoryLogic.IApplicable
+
+class EFT.InventoryLogic.ContainerCollection : EFT.InventoryLogic.Item, EFT.InventoryLogic.IItemContainer
+
+enum EFT.InventoryLogic.EquipmentSlot
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::ArmBand
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::ArmorVest
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Backpack
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Dogtag
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Earpiece
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Eyewear
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::FaceCover
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::FirstPrimaryWeapon
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Headwear
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Holster
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Pockets
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::Scabbard
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::SecondPrimaryWeapon
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::SecuredContainer
+  field    EFT.InventoryLogic.EquipmentSlot EFT.InventoryLogic.EquipmentSlot::TacticalVest
+  field    System.Int32 EFT.InventoryLogic.EquipmentSlot::value__
+
+class EFT.InventoryLogic.GearMod : EFT.InventoryLogic.Mod
+
+interface EFT.InventoryLogic.IApplicable
+
+interface EFT.InventoryLogic.IContainer : EFT.InventoryLogic.IItemContainer
+
+interface EFT.InventoryLogic.IDatabaseIdGenerator
+
+interface EFT.InventoryLogic.IItemContainer
+
+interface EFT.InventoryLogic.IItemOwner : EFT.InventoryLogic.IContainer, EFT.InventoryLogic.IItemContainer
+
+interface EFT.InventoryLogic.IMalfunctionController
+
+interface EFT.InventoryLogic.IMoveCheckable
+
+interface EFT.InventoryLogic.IWeapon
+
+class EFT.InventoryLogic.Inventory : System.Object
+  field    EFT.InventoryLogic.InventoryEquipment EFT.InventoryLogic.Inventory::Equipment
+
+class EFT.InventoryLogic.InventoryController : EFT.InventoryLogic.PersonItemController, EFT.InventoryLogic.IMalfunctionController, EFT.InventoryLogic.IContainer, EFT.InventoryLogic.IItemContainer
+  method   System.Boolean EFT.InventoryLogic.InventoryController::IsAtReachablePlace(EFT.InventoryLogic.Item)
+  property EFT.InventoryLogic.Inventory EFT.InventoryLogic.InventoryController::Inventory()
+
+class EFT.InventoryLogic.InventoryEquipment : EFT.InventoryLogic.CompoundItem
+  method   EFT.InventoryLogic.Slot EFT.InventoryLogic.InventoryEquipment::GetSlot(EFT.InventoryLogic.EquipmentSlot)
+
+class EFT.InventoryLogic.Item : System.Object
+  property System.String EFT.InventoryLogic.Item::ShortName()
+
+class EFT.InventoryLogic.ItemController : System.Object, EFT.InventoryLogic.IItemOwner, EFT.InventoryLogic.IContainer, EFT.InventoryLogic.IItemContainer, EFT.InventoryLogic.IDatabaseIdGenerator
+  field    System.Int32 EFT.InventoryLogic.ItemController::CANT_EXECUTE_ERROR_CODE
+
+class EFT.InventoryLogic.Launcher : EFT.InventoryLogic.GearMod, EFT.InventoryLogic.IWeapon
+  field    System.Int32 EFT.InventoryLogic.Launcher::DEFAULT_RANGE_VALUE
+  field    System.Int32 EFT.InventoryLogic.Launcher::RANGE_UP_SPEED
+  field    System.Single EFT.InventoryLogic.Launcher::COI
+  field    System.Single EFT.InventoryLogic.Launcher::DEFAULT_DURABILITY
+
+class EFT.InventoryLogic.Mod : EFT.InventoryLogic.CompoundItem, EFT.InventoryLogic.IMoveCheckable
+
+class EFT.InventoryLogic.PersonItemController : EFT.InventoryLogic.ItemController
+
+class EFT.InventoryLogic.Slot : System.Object, EFT.InventoryLogic.IContainer, EFT.InventoryLogic.IItemContainer
+  field    System.String EFT.InventoryLogic.Slot::BUILD_SLOT
+  field    System.String EFT.InventoryLogic.Slot::SPECIAL_SLOT_PREFIX
+  property EFT.InventoryLogic.Item EFT.InventoryLogic.Slot::ContainedItem()
+
+class EFT.InventoryLogic.Weapon : EFT.InventoryLogic.CompoundItem, EFT.InventoryLogic.IWeapon
+  field    System.Single EFT.InventoryLogic.Weapon::ERGONOMICS_MAX
+  field    System.Single EFT.InventoryLogic.Weapon::ERGONOMICS_MIN
+  field    System.Single EFT.InventoryLogic.Weapon::MOA_ON_100_METERS
+  field    System.Single EFT.InventoryLogic.Weapon::OVERHEAT_PROBLEMS_START
+  field    System.String EFT.InventoryLogic.Weapon::WEAPON_CLASS_PISTOL
+  method   EFT.InventoryLogic.Launcher EFT.InventoryLogic.Weapon::GetUnderbarrelWeapon()
+
+class EFT.LocalizationExtensions : System.Object
+  method   System.String EFT.LocalizationExtensions::Localized(System.String,System.String)
+
+class EFT.LoginStore : System.Object
+  field    System.String EFT.LoginStore::PrefsKey
+
+class EFT.MatchingOperation : System.Object
+  field    System.String EFT.MatchingOperation::MATCHING_TIMEOUT_ERROR
+
+class EFT.MenuBundles : System.Object
+  field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_CEILING_DEFAULT_BUNDLE_NAME
+  field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_FLOOR_DEFAULT_BUNDLE_NAME
+  field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_MARK_DEFAULT_BUNDLE_NAME
+  field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_WALL_DEFAULT_BUNDLE_NAME
+  field    System.String EFT.MenuBundles::MENU_PLAYER_BUNDLE_NAME
+
+class EFT.MovingPlatforms.MovingPlatform : UnityEngine.MonoBehaviour, IPhysicsTrigger
+
+interface EFT.MovingPlatforms.MovingPlatform/IPlatformTransportee
+
+class EFT.Network.NetworkConstants : System.Object
+  field    System.Int32 EFT.Network.NetworkConstants::DisconnectTimeout
+  field    System.Int32 EFT.Network.NetworkConstants::PingInterval
+  field    System.Int32 EFT.Network.NetworkConstants::PlayersLimiter
+  field    System.Int32 EFT.Network.NetworkConstants::ResourceBufferFullSize
+  field    System.Int32 EFT.Network.NetworkConstants::ResourceBufferSize
+  field    System.Int32 EFT.Network.NetworkConstants::WaitTimeout
+
+class EFT.NetworkPackets.Serialization.KnifePacketSerializationExtensions : System.Object
+  field    System.Int32 EFT.NetworkPackets.Serialization.KnifePacketSerializationExtensions::MAX_HITS_FOR_APPROVEMENT
+
+class EFT.NetworkPackets.Serialization.LauncherReloadInfoSerializationExtensions : System.Object
+  field    System.Int32 EFT.NetworkPackets.Serialization.LauncherReloadInfoSerializationExtensions::MAX_AMMO_IDS
+
+class EFT.NetworkPackets.Serialization.PhraseCommandPacketSerializationExtensions : System.Object
+  field    System.Int32 EFT.NetworkPackets.Serialization.PhraseCommandPacketSerializationExtensions::MAX_PHRASE_ID
+
+class EFT.NetworkPackets.Serialization.ShotInfoSerializationExtensions : System.Object
+  field    System.Single EFT.NetworkPackets.Serialization.ShotInfoSerializationExtensions::DAMAGE_EPSILON
+  field    System.Single EFT.NetworkPackets.Serialization.ShotInfoSerializationExtensions::PENETRATION_POWER_EPSILON
+
+class EFT.NetworkPackets.SerializationConstants : System.Object
+  field    System.Int32 EFT.NetworkPackets.SerializationConstants::MAX_FRAME_INDEX
+
+class EFT.NextObservedPlayer.ObservedPlayerCommandsMessagePool : System.Object
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerCommandsMessagePool::POOL_SIZE
+
+class EFT.NextObservedPlayer.ObservedPlayerListCommandsMessagePool : System.Object
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerListCommandsMessagePool::INIT_LIST_CAPACITY
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerListCommandsMessagePool::INIT_POOL_CAPACITY
+
+class EFT.NextObservedPlayer.ObservedPlayerListSnapshotMessagePool : System.Object
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerListSnapshotMessagePool::INIT_LIST_CAPACITY
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerListSnapshotMessagePool::INIT_POOL_CAPACITY
+
+class EFT.NextObservedPlayer.ObservedPlayerMessageJobs : System.Object
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerMessageJobs::COMMANDS_MESSAGE_SIZE
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerMessageJobs::OBSERVED_PLAYER_SIZE
+  field    System.Int32 EFT.NextObservedPlayer.ObservedPlayerMessageJobs::SNAPSHOT_MESSAGE_SIZE
+
+class EFT.Player : UnityEngine.MonoBehaviour, EFT.IPlayer, EFT.IAddHandler, EFT.IItemRelatedView, EFT.IRemoveHandler, EFT.ISetInHandsHandler, EFT.MovingPlatforms.MovingPlatform/IPlatformTransportee, Dissonance.IDissonancePlayer
+  field    EFT.Player/EAnimatorMask EFT.Player::EnabledAnimatorsPlayerDefault
+  field    EFT.Player/EAnimatorMask EFT.Player::EnabledAnimatorsSpiritDefault
+  field    EFT.Player/EAnimatorMask EFT.Player::FastAnimatorMask
+  field    System.Int32 EFT.Player::GRIP_CULL_DISTANCE
+  field    System.Int32 EFT.Player::IK_CULL_DISTANCE
+  field    System.Int32 EFT.Player::JUMP_DAMAGE
+  field    System.Int32 EFT.Player::MAX_FACESHIELD_OPERATIONS_PER_FRAME
+  field    System.Int32 EFT.Player::MAX_IK_CULL_DISTANCE
+  field    System.Int32 EFT.Player::SPRINT_DAMAGE
+  field    System.Single EFT.Player::ClampDeltaHeight
+  field    System.Single EFT.Player::DEFAULT_FP_ROLLOFF
+  field    System.Single EFT.Player::FIRST_PERSON_REVERB_FACTOR
+  field    System.Single EFT.Player::FP_GEAR_VOLUME
+  field    System.Single EFT.Player::HAND_ANIMATION_BLEND_THRESHOLD
+  field    System.Single EFT.Player::LANDING_VOLUME_MULT
+  field    System.Single EFT.Player::LOCAL_AI_GEAR_VOLUME
+  field    System.Single EFT.Player::MAX_STEP_SOUND_SPEED_FACTOR
+  field    System.Single EFT.Player::MIN_ALLOWED_MOVEMENT_SPEED
+  field    System.Single EFT.Player::MIN_COMMON_DAMAGE
+  field    System.Single EFT.Player::SURFACE_CHECK_RAYCAST_OFFSET
+  field    System.Single EFT.Player::TIME_BETWEEN_PRONE_SWEEPS
+  field    System.String EFT.Player::ARTA_MAN_NAME
+  field    System.String EFT.Player::ARTA_MAN_PROFILE_ID
+  field    System.String EFT.Player::COMPASS_RESOURCE_PATH
+  field    System.String EFT.Player::LAYER_NAME_PLAYER
+  field    System.String EFT.Player::PLANT_TRIPWIRE_TEMPLATE_PATH
+  method   System.Void EFT.Player::SetEmptyHands(Comfort.Common.Callback`1<EFT.IEmptyHandsController>)
+  method   System.Void EFT.Player::TryProceed(EFT.InventoryLogic.Item,Comfort.Common.Callback`1<EFT.IHandsController>,System.Boolean)
+  property EFT.HealthSystem.IHealthController EFT.Player::HealthController()
+  property EFT.InventoryLogic.InventoryController EFT.Player::InventoryController()
+  property EFT.Player/AbstractHandsController EFT.Player::HandsController()
+  property System.Boolean EFT.Player::IsYourPlayer()
+
+class EFT.Player/AbstractHandsController : UnityEngine.MonoBehaviour, EFT.IHandsController, IEventsConsumer
+  property EFT.InventoryLogic.Item EFT.Player/AbstractHandsController::Item()
+
+class EFT.Player/Constants : System.Object
+  field    System.Int32 EFT.Player/Constants::STEP_RANGE_MAX
+  field    System.Int32 EFT.Player/Constants::STEP_RANGE_MIN
+  field    System.Single EFT.Player/Constants::LEAN_SPEED
+  field    System.Single EFT.Player/Constants::MAX_SPRINTING_SPEED
+  field    System.Single EFT.Player/Constants::POSE_RANGE_MAX
+  field    System.Single EFT.Player/Constants::POSE_RANGE_MIN
+  field    System.Single EFT.Player/Constants::POSE_THRESHOLD
+  field    System.Single EFT.Player/Constants::SLOW_LEEN_SPEED
+  field    System.Single EFT.Player/Constants::SPEED_MAX
+  field    System.Single EFT.Player/Constants::SPEED_MAX_DELTA
+  field    System.Single EFT.Player/Constants::SPEED_MIN
+  field    System.Single EFT.Player/Constants::TILT_RANGE_MAX
+  field    System.Single EFT.Player/Constants::TILT_RANGE_MIN
+
+enum EFT.Player/EAnimatorMask
+  field    EFT.Player/EAnimatorMask EFT.Player/EAnimatorMask::Arms
+  field    EFT.Player/EAnimatorMask EFT.Player/EAnimatorMask::FBBIK
+  field    EFT.Player/EAnimatorMask EFT.Player/EAnimatorMask::IK
+  field    EFT.Player/EAnimatorMask EFT.Player/EAnimatorMask::Procedural
+  field    EFT.Player/EAnimatorMask EFT.Player/EAnimatorMask::Thirdperson
+  field    System.Int32 EFT.Player/EAnimatorMask::value__
+
+class EFT.Player/EmptyHandsController : EFT.Player/ItemHandsController, EFT.IEmptyHandsController, EFT.IHandsController, EFT.ICompassController
+
+class EFT.Player/ItemHandsController : EFT.Player/AbstractHandsController, EFT.IHandsController
+
+class EFT.PlayerInputTranslator : System.Object, EFT.IPlayerInputTranslator
+  field    EFT.Player EFT.PlayerInputTranslator::_player
+  field    System.Single EFT.PlayerInputTranslator::DOUBLE_CLICK_TIME
+  method   EFT.InputSystem.InputNode/ETranslateResult EFT.PlayerInputTranslator::TranslateCommand(EFT.InputSystem.ECommand)
+
+class EFT.PrefsUtils : System.Object
+  field    System.String EFT.PrefsUtils::FAVORITE_QUESTS
+  field    System.String EFT.PrefsUtils::FAVORITE_SCHEMES
+  field    System.String EFT.PrefsUtils::HIDEOUT_LIGHT_LEVEL
+  field    System.String EFT.PrefsUtils::HIDEOUT_WELCOME_SHOWN
+
+class EFT.Rendering.Clouds.RenderingUtils : System.Object
+  field    System.Single EFT.Rendering.Clouds.RenderingUtils::SLensAttenuation
+
+class EFT.Scenes : System.Object
+  field    System.String EFT.Scenes::HideoutSceneName
+
+class EFT.Settings.Graphics.EFTAspectHelper : System.Object
+  field    System.Single EFT.Settings.Graphics.EFTAspectHelper::ASPECT_RATIO_THRESHOLD
+
+class EFT.Settings.Graphics.EFTDisplayHelper : System.Object
+  field    System.Int32 EFT.Settings.Graphics.EFTDisplayHelper::SCREEN_MIN_HEIGHT
+  field    System.Int32 EFT.Settings.Graphics.EFTDisplayHelper::SCREEN_MIN_WIDTH
+
+class EFT.Settings.Graphics.GraphicsSettingsVersions : System.Object
+  field    System.String EFT.Settings.Graphics.GraphicsSettingsVersions::STORED
+
+class EFT.StringExtensions : System.Object
+  field    System.String EFT.StringExtensions::DIGITS
+
+interface EFT.SynchronizableObjects.ISyncEnvironment
+
+class EFT.TimeSpanExtensions : System.Object
+  field    System.String EFT.TimeSpanExtensions::DAYS_LOCALIZATION_KEY
+  field    System.String EFT.TimeSpanExtensions::HOURS_LOCALIZATION_KEY
+  field    System.String EFT.TimeSpanExtensions::MIN_LOCALIZATION_KEY
+  field    System.String EFT.TimeSpanExtensions::TIME_FORMAT_DELIMITER
+
+class EFT.Trading.PriceCalculator : System.Object
+  field    System.Double EFT.Trading.PriceCalculator::LOG_POW_BASE
+  field    System.Double EFT.Trading.PriceCalculator::PRICE_MODIFIER
+  field    System.Double EFT.Trading.PriceCalculator::RESOURCE_ITEM_TAX_FIRST_COEFFICIENT
+  field    System.Double EFT.Trading.PriceCalculator::RESOURCE_ITEM_TAX_SECOND_COEFFICIENT
+  field    System.Double EFT.Trading.PriceCalculator::TEAMMATE_DOGTAG_PRICE
+  field    System.Double EFT.Trading.PriceCalculator::ZERO_DURABILITY_COEFFICIENT
+
+class EFT.TradingLocales : System.Object
+  field    System.String EFT.TradingLocales::OUT_OF_STOCK
+  field    System.String EFT.TradingLocales::PURCHASE_LIMIT
+  field    System.String EFT.TradingLocales::PURCHASE_MAX
+
+class EFT.UI.TaskRewardValuesTextGetter : System.Object
+  field    System.String EFT.UI.TaskRewardValuesTextGetter::STATS_TYPE_LOCALIZATION_KEY
+
+class EFT.UI.TextGameMockData : System.Object
+  field    System.String EFT.UI.TextGameMockData::BATTLE_FIELD
+  field    System.String EFT.UI.TextGameMockData::BURNT_VILLAGE
+  field    System.String EFT.UI.TextGameMockData::FORT
+  field    System.String EFT.UI.TextGameMockData::SWAMP
+  field    System.String EFT.UI.TextGameMockData::TARGRAD
+  field    System.String EFT.UI.TextGameMockData::TARGRAD_TALES
+  field    System.String EFT.UI.TextGameMockData::TEMPLE
+  field    System.String EFT.UI.TextGameMockData::VILLAGE
+  field    System.String EFT.UI.TextGameMockData::WITCH_HOUSE
+
+class EFT.UI.UICanvasScalerController : System.Object
+  field    System.Int32 EFT.UI.UICanvasScalerController::REFERENCE_RESOLUTION_X
+  field    System.Int32 EFT.UI.UICanvasScalerController::REFERENCE_RESOLUTION_Y
+
+class EFT.UI.UISetExtensions : System.Object
+  field    System.Int32 EFT.UI.UISetExtensions::SET_PARAMETERS_LENGTH
+  field    System.String EFT.UI.UISetExtensions::SET_METHOD_NAME
+
+class EFT.Utilities.CpuAffinityHelper : System.Object
+  field    System.Int32 EFT.Utilities.CpuAffinityHelper::ERROR_INSUFFICIENT_BUFFER
+
+class EFT.Utilities.FastRndom : System.Object
+  field    System.Int32 EFT.Utilities.FastRndom::Count
+  field    System.Single EFT.Utilities.FastRndom::IntToFloat
+
+class EFT.Utilities.GetDriveTypeUtility : System.Object
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::ATA_FLAGS_DATA_IN
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_ANY_ACCESS
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_ATTRIBUTE_NORMAL
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_DEVICE_CONTROLLER
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_DEVICE_MASS_STORAGE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_READ_ACCESS
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_SHARE_READ
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_SHARE_WRITE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FILE_WRITE_ACCESS
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::FORMAT_MESSAGE_FROM_SYSTEM
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::GENERIC_READ
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::GENERIC_WRITE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_SCSI_BASE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_STORAGE_BASE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_VOLUME_BASE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::METHOD_BUFFERED
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::OPEN_EXISTING
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::PropertyStandardQuery
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::StorageDeviceSeekPenaltyProperty
+
+class EFT.Weather.CloudinessTypeExtensions : System.Object
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::CLEAR_VALUE
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::CLOUDY_VALUE
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::CLOUDY_WITH_GAPS_VALUE
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::HEAVY_CLOUD_COVER_VALUE
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::PARTLY_CLOUDY_VALUE
+  field    System.Single EFT.Weather.CloudinessTypeExtensions::THUNDERCLOUD_VALUE
+
+class EFT.Weather.FogTypeExtensions : System.Object
+  field    System.Single EFT.Weather.FogTypeExtensions::CONTINUOUS_VALUE
+  field    System.Single EFT.Weather.FogTypeExtensions::FAINT_VALUE
+  field    System.Single EFT.Weather.FogTypeExtensions::FOG_VALUE
+  field    System.Single EFT.Weather.FogTypeExtensions::HEAVY_VALUE
+  field    System.Single EFT.Weather.FogTypeExtensions::NO_FOG_VALUE
+
+class EFT.Weather.SphericalHarmonicsL2JobExtensions : System.Object
+  field    System.Int32 EFT.Weather.SphericalHarmonicsL2JobExtensions::kCoeffCount
+  field    System.Int32 EFT.Weather.SphericalHarmonicsL2JobExtensions::kCoeffCountSIMD
+  field    System.Int32 EFT.Weather.SphericalHarmonicsL2JobExtensions::kColorChannelCount
+  field    System.Int32 EFT.Weather.SphericalHarmonicsL2JobExtensions::kFloatCount
+  field    System.Int32 EFT.Weather.SphericalHarmonicsL2JobExtensions::kVec4Count
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::k3Sqrt5Div4SqrtPI
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kInv2SqrtPI
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kNormalization
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kOneThird
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kPI
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kSqrt15Div2SqrtPI
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kSqrt15Div4SqrtPI
+  field    System.Single EFT.Weather.SphericalHarmonicsL2JobExtensions::kSqrt3Div2SqrtPI
+
+class EFT.Weather.WindSpeedExtensions : System.Object
+  field    System.Single EFT.Weather.WindSpeedExtensions::HURRICANE_VALUE
+  field    System.Single EFT.Weather.WindSpeedExtensions::LIGHT_VALUE
+  field    System.Single EFT.Weather.WindSpeedExtensions::MAX_VALUE
+  field    System.Single EFT.Weather.WindSpeedExtensions::MODERATE_VALUE
+  field    System.Single EFT.Weather.WindSpeedExtensions::STRONG_VALUE
+  field    System.Single EFT.Weather.WindSpeedExtensions::VERY_STRONG_VALUE
+
+class ExceptionsHelper : System.Object
+  field    System.UInt32 ExceptionsHelper::PACKET_MAX_SIZE
+
+class FlyingWormConsole3.LiteNetLib.NetConstants : System.Object
+  field    System.Byte FlyingWormConsole3.LiteNetLib.NetConstants::MaxConnectionNumber
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::ChanneledHeaderSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::DefaultWindowSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::FragmentHeaderSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::FragmentedHeaderTotalSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::HeaderSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::MaxUdpHeaderSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::PacketPoolSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::ProtocolId
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::SocketBufferSize
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.NetConstants::SocketTTL
+  field    System.UInt16 FlyingWormConsole3.LiteNetLib.NetConstants::HalfMaxSequence
+  field    System.UInt16 FlyingWormConsole3.LiteNetLib.NetConstants::MaxSequence
+
+class FlyingWormConsole3.LiteNetLib.Utils.CRC32C : System.Object
+  field    System.Int32 FlyingWormConsole3.LiteNetLib.Utils.CRC32C::ChecksumSize
+  field    System.UInt32 FlyingWormConsole3.LiteNetLib.Utils.CRC32C::Poly
+
+class GPUInstancer.GPUInstancerConstants : System.Object
+  field    System.Single GPUInstancer.GPUInstancerConstants::FADE_DIST
+
+class HBAO_Core : UnityEngine.MonoBehaviour
+  field    System.Int32 HBAO_Core::NUM_MRTS
+
+class HBAO_Core/Pass : System.Object
+  field    System.Int32 HBAO_Core/Pass::AO_Deinterleaved_HighQuality
+  field    System.Int32 HBAO_Core/Pass::AO_Deinterleaved_HighestQuality
+  field    System.Int32 HBAO_Core/Pass::AO_Deinterleaved_LowQuality
+  field    System.Int32 HBAO_Core/Pass::AO_Deinterleaved_LowestQuality
+  field    System.Int32 HBAO_Core/Pass::AO_Deinterleaved_MediumQuality
+  field    System.Int32 HBAO_Core/Pass::AO_HighQuality
+  field    System.Int32 HBAO_Core/Pass::AO_HighestQuality
+  field    System.Int32 HBAO_Core/Pass::AO_LowQuality
+  field    System.Int32 HBAO_Core/Pass::AO_LowestQuality
+  field    System.Int32 HBAO_Core/Pass::AO_MediumQuality
+  field    System.Int32 HBAO_Core/Pass::Atlas
+  field    System.Int32 HBAO_Core/Pass::Blur_X_ExtraWide
+  field    System.Int32 HBAO_Core/Pass::Blur_X_Medium
+  field    System.Int32 HBAO_Core/Pass::Blur_X_Narrow
+  field    System.Int32 HBAO_Core/Pass::Blur_X_Wide
+  field    System.Int32 HBAO_Core/Pass::Blur_Y_ExtraWide
+  field    System.Int32 HBAO_Core/Pass::Blur_Y_Medium
+  field    System.Int32 HBAO_Core/Pass::Blur_Y_Narrow
+  field    System.Int32 HBAO_Core/Pass::Blur_Y_Wide
+  field    System.Int32 HBAO_Core/Pass::Combine_ColorBleeding
+  field    System.Int32 HBAO_Core/Pass::Combine_Deffered
+  field    System.Int32 HBAO_Core/Pass::Combine_Deffered_Multiplicative
+  field    System.Int32 HBAO_Core/Pass::Combine_Integrated
+  field    System.Int32 HBAO_Core/Pass::Combine_Integrated_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Combine_Integrated_Multiplicative
+  field    System.Int32 HBAO_Core/Pass::Combine_Integrated_Multiplicative_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Composite
+  field    System.Int32 HBAO_Core/Pass::Composite_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_AO_Only
+  field    System.Int32 HBAO_Core/Pass::Debug_AO_Only_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_ColorBleeding_Only
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_Additive
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_Additive_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_Multiplicative
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_Multiplicative_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithAO_AOOnly
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithAO_AOOnly_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithoutAO_AOOnly
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithoutAO_AOOnly_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithoutAO_WithAO
+  field    System.Int32 HBAO_Core/Pass::Debug_Split_WithoutAO_WithAO_MultiBounce
+  field    System.Int32 HBAO_Core/Pass::Depth_Deinterleaving_2x2
+  field    System.Int32 HBAO_Core/Pass::Depth_Deinterleaving_4x4
+  field    System.Int32 HBAO_Core/Pass::Normals_Deinterleaving_2x2
+  field    System.Int32 HBAO_Core/Pass::Normals_Deinterleaving_4x4
+  field    System.Int32 HBAO_Core/Pass::Reinterleaving_2x2
+  field    System.Int32 HBAO_Core/Pass::Reinterleaving_4x4
+
+interface IEventsConsumer
+
+interface IPhysicsTrigger
+
+class InGameMemoryManagement : System.Object
+  field    System.Single InGameMemoryManagement::COLLECT_DELAY
+
+class Interpolation.InterpolatorConstants : System.Object
+  field    System.Int32 Interpolation.InterpolatorConstants::NOT_VALID_INT
+  field    System.Single Interpolation.InterpolatorConstants::NOT_VALID_FLOAT
+
+class Koenigz.PerfectCulling.EFT.LightVolumeGeometryUtility : System.Object
+  field    System.Single Koenigz.PerfectCulling.EFT.LightVolumeGeometryUtility::TETRAHEDRON_VOLUME_DIVIDER
+
+class Koenigz.PerfectCulling.EFT.PerfectCullingSamplingBuffer : System.Object
+  field    System.Int32 Koenigz.PerfectCulling.EFT.PerfectCullingSamplingBuffer::INDEX_SIZE
+  field    System.Int32 Koenigz.PerfectCulling.EFT.PerfectCullingSamplingBuffer::MAX_SAMPLE_ARRAY_SIZE
+
+class Koenigz.PerfectCulling.EFT.PerfectCullingSharedOccluderGenerator : System.Object
+  field    System.String Koenigz.PerfectCulling.EFT.PerfectCullingSharedOccluderGenerator::SHARED_OCCLUDER_LAYER
+  field    System.String Koenigz.PerfectCulling.EFT.PerfectCullingSharedOccluderGenerator::SHARED_OCCLUDER_NAME
+
+class Koenigz.PerfectCulling.PerfectCullingBakeAllocator : System.Object
+  field    System.Int32 Koenigz.PerfectCulling.PerfectCullingBakeAllocator::BAKE_INDEX_BUFFER_SIZE
+
+class Koenigz.PerfectCulling.PerfectCullingConstants : System.Object
+  field    System.Boolean Koenigz.PerfectCulling.PerfectCullingConstants::SafetyChecks
+  field    System.Int32 Koenigz.PerfectCulling.PerfectCullingConstants::CamBakeLayer
+  field    System.Int32 Koenigz.PerfectCulling.PerfectCullingConstants::MaxRenderers
+  field    System.Int32 Koenigz.PerfectCulling.PerfectCullingConstants::SampleBatchCount
+
+class Koenigz.PerfectCulling.PerfectCullingUtil : System.Object
+  field    System.String Koenigz.PerfectCulling.PerfectCullingUtil::CULLING_DATA_PATH
+  field    System.String Koenigz.PerfectCulling.PerfectCullingUtil::SHADOW_NAME_MARKER
+  field    System.String Koenigz.PerfectCulling.PerfectCullingUtil::STENCIL_NAME_MARKER
+
+class Mirror.Compression : System.Object
+  field    System.Single Mirror.Compression::QuaternionMaxRange
+  field    System.Single Mirror.Compression::QuaternionMinRange
+  field    System.UInt16 Mirror.Compression::TenBitsMax
+
+class NonAllocLineCaster : System.Object
+  field    System.Int32 NonAllocLineCaster::MIN_HITS_COUNT
+
+class PerformanceTestLogger : System.Object
+  field    System.String PerformanceTestLogger::string_0
+
+class PhysicsExtensions : System.Object
+  field    System.Int32 PhysicsExtensions::_linecastPreciseMaxIterations
+  field    System.Single PhysicsExtensions::_linecastPreciseExtend
+
+class PhysicsExtensions/Overseer : System.Object
+  field    System.Int32 PhysicsExtensions/Overseer::_countForDetectStatus
+  field    System.Int64 PhysicsExtensions/Overseer::_alertTime
+  field    System.Single PhysicsExtensions/Overseer::_alertDelay
+
+class PhysicsExtensions/UpdateController : System.Object
+  field    System.Single PhysicsExtensions/UpdateController::_defaultQuality
+
+class PhysicsExtensions/UpdateController/Quality : System.Object
+  field    System.Single PhysicsExtensions/UpdateController/Quality::High
+  field    System.Single PhysicsExtensions/UpdateController/Quality::Low
+
+class PlayerConstants : System.Object
+  field    System.Single PlayerConstants::MAX_DELTA_TIME
+  field    System.Single PlayerConstants::SHOT_MAX_FLY_TIME
+
+class PlayerMotor : UnityEngine.MonoBehaviour
+
+class PlayerMotor/Constants : System.Object
+  field    System.Single PlayerMotor/Constants::CROUCH_POSE
+  field    System.Single PlayerMotor/Constants::PRONE_POSE
+  field    System.Single PlayerMotor/Constants::SPEED_MAX
+  field    System.Single PlayerMotor/Constants::SPEED_MIN
+  field    System.Single PlayerMotor/Constants::STAND_POSE
+  field    System.String PlayerMotor/Constants::DIRECTION_X_PARAM_NAME
+  field    System.String PlayerMotor/Constants::DIRECTION_Y_PARAM_NAME
+  field    System.String PlayerMotor/Constants::POSE_LEVEL_PARAM_NAME
+  field    System.String PlayerMotor/Constants::SPEED_PARAM_NAME
+
+class RendererExtensions : System.Object
+  field    System.Int32 RendererExtensions::Z_POSITION
+  field    System.Single RendererExtensions::STEP
+
+class SavWav : System.Object
+  field    System.Int32 SavWav::HEADER_SIZE
+
+class ScriptOrder : System.Attribute
+  method   System.Void ScriptOrder::.ctor(System.Int32)
+
+class ScriptOrders : System.Object
+  field    System.Int32 ScriptOrders::ABSTRACT_APPLICATION_ORDER
+  field    System.Int32 ScriptOrders::ABSTRACT_GAME_ORDER
+  field    System.Int32 ScriptOrders::AMBIENT_HIGHLIGHT_ORDER
+  field    System.Int32 ScriptOrders::AMBIENT_LIGHT_ORDER
+  field    System.Int32 ScriptOrders::CHANNEL_COMBINED_ORDER
+  field    System.Int32 ScriptOrders::CLIENT_APPLICATION_ORDER
+  field    System.Int32 ScriptOrders::CULLING_OBJECT_ORDER
+  field    System.Int32 ScriptOrders::DECAL_RENDERER_ORDER
+  field    System.Int32 ScriptOrders::DISABLER_CULLING_OBJECT_ORDER
+  field    System.Int32 ScriptOrders::DOOR_AMBIENT_ORDER
+  field    System.Int32 ScriptOrders::FRAME_COUNTER_ORDER
+  field    System.Int32 ScriptOrders::FRAME_ENDER
+  field    System.Int32 ScriptOrders::FRAME_STARTER_ORDER
+  field    System.Int32 ScriptOrders::GAME_WORLD_ORDER
+  field    System.Int32 ScriptOrders::IMPOSTERS_RENDERER_ORDER
+  field    System.Int32 ScriptOrders::LAMP_CONTROLLER_ORDER
+  field    System.Int32 ScriptOrders::NETWORK_SIMULATOR_ORDER
+  field    System.Int32 ScriptOrders::SHOTGUN_CVS_MAKER_ORDER
+  field    System.Int32 ScriptOrders::STENCIL_SHADOW_ORDER
+  field    System.Int32 ScriptOrders::WATER_FOR_SSR_ORDER
+  field    System.Int32 ScriptOrders::WATER_RENDERER_ORDER
+  field    System.Int32 ScriptOrders::WEATHER_OBSTACLE_ORDER
+  field    System.Int32 ScriptOrders::WINDOW_BREAKER_MANAGER_ORDER
+  field    System.Int32 ScriptOrders::WINDOW_BREAKER_ORDER
+
+class SoundOcclusionObstacleChecker : System.Object
+  field    System.Int16 SoundOcclusionObstacleChecker::MAX_BUFFER_SIZE
+  field    System.Single SoundOcclusionObstacleChecker::MAX_OBSTACLE_EFFECT
+  field    System.Single SoundOcclusionObstacleChecker::MIN_OBJECT_SIZE
+  field    System.Single SoundOcclusionObstacleChecker::MIN_OBSTACLE_EFFECT
+  field    System.Single SoundOcclusionObstacleChecker::MIN_WALL_HEIGHT
+  field    System.Single SoundOcclusionObstacleChecker::MIN_WALL_WIDENESS
+  field    System.Single SoundOcclusionObstacleChecker::SQR_MIN_DISTANCE_BETWEEN_OBSTACLES
+
+class StringBuilderExtension : System.Object
+  field    System.Int32 StringBuilderExtension::DIGITS_RANGE
+
+class UnityEngine.UI.Extensions.FlowLayoutGroup : UnityEngine.UI.LayoutGroup
+
+class Utils : System.Object
+  field    System.Single Utils::LOW_ACCURACY_DELTA
+  field    System.Single Utils::MAX_NAVMESH_HIT_OFFSET
+
+class UtilsCos : System.Object
+  field    System.Single UtilsCos::COS_0_RAD
+  field    System.Single UtilsCos::COS_100_RAD
+  field    System.Single UtilsCos::COS_101_RAD
+  field    System.Single UtilsCos::COS_102_RAD
+  field    System.Single UtilsCos::COS_103_RAD
+  field    System.Single UtilsCos::COS_104_RAD
+  field    System.Single UtilsCos::COS_105_RAD
+  field    System.Single UtilsCos::COS_106_RAD
+  field    System.Single UtilsCos::COS_107_RAD
+  field    System.Single UtilsCos::COS_108_RAD
+  field    System.Single UtilsCos::COS_109_RAD
+  field    System.Single UtilsCos::COS_10_RAD
+  field    System.Single UtilsCos::COS_110_RAD
+  field    System.Single UtilsCos::COS_111_RAD
+  field    System.Single UtilsCos::COS_112_RAD
+  field    System.Single UtilsCos::COS_113_RAD
+  field    System.Single UtilsCos::COS_114_RAD
+  field    System.Single UtilsCos::COS_115_RAD
+  field    System.Single UtilsCos::COS_116_RAD
+  field    System.Single UtilsCos::COS_117_RAD
+  field    System.Single UtilsCos::COS_118_RAD
+  field    System.Single UtilsCos::COS_119_RAD
+  field    System.Single UtilsCos::COS_11_RAD
+  field    System.Single UtilsCos::COS_120_RAD
+  field    System.Single UtilsCos::COS_121_RAD
+  field    System.Single UtilsCos::COS_122_RAD
+  field    System.Single UtilsCos::COS_123_RAD
+  field    System.Single UtilsCos::COS_124_RAD
+  field    System.Single UtilsCos::COS_125_RAD
+  field    System.Single UtilsCos::COS_126_RAD
+  field    System.Single UtilsCos::COS_127_RAD
+  field    System.Single UtilsCos::COS_128_RAD
+  field    System.Single UtilsCos::COS_129_RAD
+  field    System.Single UtilsCos::COS_12_RAD
+  field    System.Single UtilsCos::COS_130_RAD
+  field    System.Single UtilsCos::COS_131_RAD
+  field    System.Single UtilsCos::COS_132_RAD
+  field    System.Single UtilsCos::COS_133_RAD
+  field    System.Single UtilsCos::COS_134_RAD
+  field    System.Single UtilsCos::COS_135_RAD
+  field    System.Single UtilsCos::COS_136_RAD
+  field    System.Single UtilsCos::COS_137_RAD
+  field    System.Single UtilsCos::COS_138_RAD
+  field    System.Single UtilsCos::COS_139_RAD
+  field    System.Single UtilsCos::COS_13_RAD
+  field    System.Single UtilsCos::COS_140_RAD
+  field    System.Single UtilsCos::COS_141_RAD
+  field    System.Single UtilsCos::COS_142_RAD
+  field    System.Single UtilsCos::COS_143_RAD
+  field    System.Single UtilsCos::COS_144_RAD
+  field    System.Single UtilsCos::COS_145_RAD
+  field    System.Single UtilsCos::COS_146_RAD
+  field    System.Single UtilsCos::COS_147_RAD
+  field    System.Single UtilsCos::COS_148_RAD
+  field    System.Single UtilsCos::COS_149_RAD
+  field    System.Single UtilsCos::COS_14_RAD
+  field    System.Single UtilsCos::COS_150_RAD
+  field    System.Single UtilsCos::COS_151_RAD
+  field    System.Single UtilsCos::COS_152_RAD
+  field    System.Single UtilsCos::COS_153_RAD
+  field    System.Single UtilsCos::COS_154_RAD
+  field    System.Single UtilsCos::COS_155_RAD
+  field    System.Single UtilsCos::COS_156_RAD
+  field    System.Single UtilsCos::COS_157_RAD
+  field    System.Single UtilsCos::COS_158_RAD
+  field    System.Single UtilsCos::COS_159_RAD
+  field    System.Single UtilsCos::COS_15_RAD
+  field    System.Single UtilsCos::COS_160_RAD
+  field    System.Single UtilsCos::COS_161_RAD
+  field    System.Single UtilsCos::COS_162_RAD
+  field    System.Single UtilsCos::COS_163_RAD
+  field    System.Single UtilsCos::COS_164_RAD
+  field    System.Single UtilsCos::COS_165_RAD
+  field    System.Single UtilsCos::COS_166_RAD
+  field    System.Single UtilsCos::COS_167_RAD
+  field    System.Single UtilsCos::COS_168_RAD
+  field    System.Single UtilsCos::COS_169_RAD
+  field    System.Single UtilsCos::COS_16_RAD
+  field    System.Single UtilsCos::COS_170_RAD
+  field    System.Single UtilsCos::COS_171_RAD
+  field    System.Single UtilsCos::COS_172_RAD
+  field    System.Single UtilsCos::COS_173_RAD
+  field    System.Single UtilsCos::COS_174_RAD
+  field    System.Single UtilsCos::COS_175_RAD
+  field    System.Single UtilsCos::COS_176_RAD
+  field    System.Single UtilsCos::COS_177_RAD
+  field    System.Single UtilsCos::COS_178_RAD
+  field    System.Single UtilsCos::COS_179_RAD
+  field    System.Single UtilsCos::COS_17_RAD
+  field    System.Single UtilsCos::COS_180_RAD
+  field    System.Single UtilsCos::COS_181_RAD
+  field    System.Single UtilsCos::COS_182_RAD
+  field    System.Single UtilsCos::COS_183_RAD
+  field    System.Single UtilsCos::COS_184_RAD
+  field    System.Single UtilsCos::COS_185_RAD
+  field    System.Single UtilsCos::COS_186_RAD
+  field    System.Single UtilsCos::COS_187_RAD
+  field    System.Single UtilsCos::COS_188_RAD
+  field    System.Single UtilsCos::COS_189_RAD
+  field    System.Single UtilsCos::COS_18_RAD
+  field    System.Single UtilsCos::COS_190_RAD
+  field    System.Single UtilsCos::COS_191_RAD
+  field    System.Single UtilsCos::COS_192_RAD
+  field    System.Single UtilsCos::COS_193_RAD
+  field    System.Single UtilsCos::COS_194_RAD
+  field    System.Single UtilsCos::COS_195_RAD
+  field    System.Single UtilsCos::COS_196_RAD
+  field    System.Single UtilsCos::COS_197_RAD
+  field    System.Single UtilsCos::COS_198_RAD
+  field    System.Single UtilsCos::COS_199_RAD
+  field    System.Single UtilsCos::COS_19_RAD
+  field    System.Single UtilsCos::COS_1_RAD
+  field    System.Single UtilsCos::COS_200_RAD
+  field    System.Single UtilsCos::COS_201_RAD
+  field    System.Single UtilsCos::COS_202_RAD
+  field    System.Single UtilsCos::COS_203_RAD
+  field    System.Single UtilsCos::COS_204_RAD
+  field    System.Single UtilsCos::COS_205_RAD
+  field    System.Single UtilsCos::COS_206_RAD
+  field    System.Single UtilsCos::COS_207_RAD
+  field    System.Single UtilsCos::COS_208_RAD
+  field    System.Single UtilsCos::COS_209_RAD
+  field    System.Single UtilsCos::COS_20_RAD
+  field    System.Single UtilsCos::COS_210_RAD
+  field    System.Single UtilsCos::COS_211_RAD
+  field    System.Single UtilsCos::COS_212_RAD
+  field    System.Single UtilsCos::COS_213_RAD
+  field    System.Single UtilsCos::COS_214_RAD
+  field    System.Single UtilsCos::COS_215_RAD
+  field    System.Single UtilsCos::COS_216_RAD
+  field    System.Single UtilsCos::COS_217_RAD
+  field    System.Single UtilsCos::COS_218_RAD
+  field    System.Single UtilsCos::COS_219_RAD
+  field    System.Single UtilsCos::COS_21_RAD
+  field    System.Single UtilsCos::COS_220_RAD
+  field    System.Single UtilsCos::COS_221_RAD
+  field    System.Single UtilsCos::COS_222_RAD
+  field    System.Single UtilsCos::COS_223_RAD
+  field    System.Single UtilsCos::COS_224_RAD
+  field    System.Single UtilsCos::COS_225_RAD
+  field    System.Single UtilsCos::COS_226_RAD
+  field    System.Single UtilsCos::COS_227_RAD
+  field    System.Single UtilsCos::COS_228_RAD
+  field    System.Single UtilsCos::COS_229_RAD
+  field    System.Single UtilsCos::COS_22_RAD
+  field    System.Single UtilsCos::COS_230_RAD
+  field    System.Single UtilsCos::COS_231_RAD
+  field    System.Single UtilsCos::COS_232_RAD
+  field    System.Single UtilsCos::COS_233_RAD
+  field    System.Single UtilsCos::COS_234_RAD
+  field    System.Single UtilsCos::COS_235_RAD
+  field    System.Single UtilsCos::COS_236_RAD
+  field    System.Single UtilsCos::COS_237_RAD
+  field    System.Single UtilsCos::COS_238_RAD
+  field    System.Single UtilsCos::COS_239_RAD
+  field    System.Single UtilsCos::COS_23_RAD
+  field    System.Single UtilsCos::COS_240_RAD
+  field    System.Single UtilsCos::COS_241_RAD
+  field    System.Single UtilsCos::COS_242_RAD
+  field    System.Single UtilsCos::COS_243_RAD
+  field    System.Single UtilsCos::COS_244_RAD
+  field    System.Single UtilsCos::COS_245_RAD
+  field    System.Single UtilsCos::COS_246_RAD
+  field    System.Single UtilsCos::COS_247_RAD
+  field    System.Single UtilsCos::COS_248_RAD
+  field    System.Single UtilsCos::COS_249_RAD
+  field    System.Single UtilsCos::COS_24_RAD
+  field    System.Single UtilsCos::COS_250_RAD
+  field    System.Single UtilsCos::COS_251_RAD
+  field    System.Single UtilsCos::COS_252_RAD
+  field    System.Single UtilsCos::COS_253_RAD
+  field    System.Single UtilsCos::COS_254_RAD
+  field    System.Single UtilsCos::COS_255_RAD
+  field    System.Single UtilsCos::COS_256_RAD
+  field    System.Single UtilsCos::COS_257_RAD
+  field    System.Single UtilsCos::COS_258_RAD
+  field    System.Single UtilsCos::COS_259_RAD
+  field    System.Single UtilsCos::COS_25_RAD
+  field    System.Single UtilsCos::COS_260_RAD
+  field    System.Single UtilsCos::COS_261_RAD
+  field    System.Single UtilsCos::COS_262_RAD
+  field    System.Single UtilsCos::COS_263_RAD
+  field    System.Single UtilsCos::COS_264_RAD
+  field    System.Single UtilsCos::COS_265_RAD
+  field    System.Single UtilsCos::COS_266_RAD
+  field    System.Single UtilsCos::COS_267_RAD
+  field    System.Single UtilsCos::COS_268_RAD
+  field    System.Single UtilsCos::COS_269_RAD
+  field    System.Single UtilsCos::COS_26_RAD
+  field    System.Single UtilsCos::COS_270_RAD
+  field    System.Single UtilsCos::COS_271_RAD
+  field    System.Single UtilsCos::COS_272_RAD
+  field    System.Single UtilsCos::COS_273_RAD
+  field    System.Single UtilsCos::COS_274_RAD
+  field    System.Single UtilsCos::COS_275_RAD
+  field    System.Single UtilsCos::COS_276_RAD
+  field    System.Single UtilsCos::COS_277_RAD
+  field    System.Single UtilsCos::COS_278_RAD
+  field    System.Single UtilsCos::COS_279_RAD
+  field    System.Single UtilsCos::COS_27_RAD
+  field    System.Single UtilsCos::COS_280_RAD
+  field    System.Single UtilsCos::COS_281_RAD
+  field    System.Single UtilsCos::COS_282_RAD
+  field    System.Single UtilsCos::COS_283_RAD
+  field    System.Single UtilsCos::COS_284_RAD
+  field    System.Single UtilsCos::COS_285_RAD
+  field    System.Single UtilsCos::COS_286_RAD
+  field    System.Single UtilsCos::COS_287_RAD
+  field    System.Single UtilsCos::COS_288_RAD
+  field    System.Single UtilsCos::COS_289_RAD
+  field    System.Single UtilsCos::COS_28_RAD
+  field    System.Single UtilsCos::COS_290_RAD
+  field    System.Single UtilsCos::COS_291_RAD
+  field    System.Single UtilsCos::COS_292_RAD
+  field    System.Single UtilsCos::COS_293_RAD
+  field    System.Single UtilsCos::COS_294_RAD
+  field    System.Single UtilsCos::COS_295_RAD
+  field    System.Single UtilsCos::COS_296_RAD
+  field    System.Single UtilsCos::COS_297_RAD
+  field    System.Single UtilsCos::COS_298_RAD
+  field    System.Single UtilsCos::COS_299_RAD
+  field    System.Single UtilsCos::COS_29_RAD
+  field    System.Single UtilsCos::COS_2_RAD
+  field    System.Single UtilsCos::COS_300_RAD
+  field    System.Single UtilsCos::COS_301_RAD
+  field    System.Single UtilsCos::COS_302_RAD
+  field    System.Single UtilsCos::COS_303_RAD
+  field    System.Single UtilsCos::COS_304_RAD
+  field    System.Single UtilsCos::COS_305_RAD
+  field    System.Single UtilsCos::COS_306_RAD
+  field    System.Single UtilsCos::COS_307_RAD
+  field    System.Single UtilsCos::COS_308_RAD
+  field    System.Single UtilsCos::COS_309_RAD
+  field    System.Single UtilsCos::COS_30_RAD
+  field    System.Single UtilsCos::COS_310_RAD
+  field    System.Single UtilsCos::COS_311_RAD
+  field    System.Single UtilsCos::COS_312_RAD
+  field    System.Single UtilsCos::COS_313_RAD
+  field    System.Single UtilsCos::COS_314_RAD
+  field    System.Single UtilsCos::COS_315_RAD
+  field    System.Single UtilsCos::COS_316_RAD
+  field    System.Single UtilsCos::COS_317_RAD
+  field    System.Single UtilsCos::COS_318_RAD
+  field    System.Single UtilsCos::COS_319_RAD
+  field    System.Single UtilsCos::COS_31_RAD
+  field    System.Single UtilsCos::COS_320_RAD
+  field    System.Single UtilsCos::COS_321_RAD
+  field    System.Single UtilsCos::COS_322_RAD
+  field    System.Single UtilsCos::COS_323_RAD
+  field    System.Single UtilsCos::COS_324_RAD
+  field    System.Single UtilsCos::COS_325_RAD
+  field    System.Single UtilsCos::COS_326_RAD
+  field    System.Single UtilsCos::COS_327_RAD
+  field    System.Single UtilsCos::COS_328_RAD
+  field    System.Single UtilsCos::COS_329_RAD
+  field    System.Single UtilsCos::COS_32_RAD
+  field    System.Single UtilsCos::COS_330_RAD
+  field    System.Single UtilsCos::COS_331_RAD
+  field    System.Single UtilsCos::COS_332_RAD
+  field    System.Single UtilsCos::COS_333_RAD
+  field    System.Single UtilsCos::COS_334_RAD
+  field    System.Single UtilsCos::COS_335_RAD
+  field    System.Single UtilsCos::COS_336_RAD
+  field    System.Single UtilsCos::COS_337_RAD
+  field    System.Single UtilsCos::COS_338_RAD
+  field    System.Single UtilsCos::COS_339_RAD
+  field    System.Single UtilsCos::COS_33_RAD
+  field    System.Single UtilsCos::COS_340_RAD
+  field    System.Single UtilsCos::COS_341_RAD
+  field    System.Single UtilsCos::COS_342_RAD
+  field    System.Single UtilsCos::COS_343_RAD
+  field    System.Single UtilsCos::COS_344_RAD
+  field    System.Single UtilsCos::COS_345_RAD
+  field    System.Single UtilsCos::COS_346_RAD
+  field    System.Single UtilsCos::COS_347_RAD
+  field    System.Single UtilsCos::COS_348_RAD
+  field    System.Single UtilsCos::COS_349_RAD
+  field    System.Single UtilsCos::COS_34_RAD
+  field    System.Single UtilsCos::COS_350_RAD
+  field    System.Single UtilsCos::COS_351_RAD
+  field    System.Single UtilsCos::COS_352_RAD
+  field    System.Single UtilsCos::COS_353_RAD
+  field    System.Single UtilsCos::COS_354_RAD
+  field    System.Single UtilsCos::COS_355_RAD
+  field    System.Single UtilsCos::COS_356_RAD
+  field    System.Single UtilsCos::COS_357_RAD
+  field    System.Single UtilsCos::COS_358_RAD
+  field    System.Single UtilsCos::COS_359_RAD
+  field    System.Single UtilsCos::COS_35_RAD
+  field    System.Single UtilsCos::COS_360_RAD
+  field    System.Single UtilsCos::COS_36_RAD
+  field    System.Single UtilsCos::COS_37_RAD
+  field    System.Single UtilsCos::COS_38_RAD
+  field    System.Single UtilsCos::COS_39_RAD
+  field    System.Single UtilsCos::COS_3_RAD
+  field    System.Single UtilsCos::COS_40_RAD
+  field    System.Single UtilsCos::COS_41_RAD
+  field    System.Single UtilsCos::COS_42_RAD
+  field    System.Single UtilsCos::COS_43_RAD
+  field    System.Single UtilsCos::COS_44_RAD
+  field    System.Single UtilsCos::COS_45_RAD
+  field    System.Single UtilsCos::COS_46_RAD
+  field    System.Single UtilsCos::COS_47_RAD
+  field    System.Single UtilsCos::COS_48_RAD
+  field    System.Single UtilsCos::COS_49_RAD
+  field    System.Single UtilsCos::COS_4_RAD
+  field    System.Single UtilsCos::COS_50_RAD
+  field    System.Single UtilsCos::COS_51_RAD
+  field    System.Single UtilsCos::COS_52_RAD
+  field    System.Single UtilsCos::COS_53_RAD
+  field    System.Single UtilsCos::COS_54_RAD
+  field    System.Single UtilsCos::COS_55_RAD
+  field    System.Single UtilsCos::COS_56_RAD
+  field    System.Single UtilsCos::COS_57_RAD
+  field    System.Single UtilsCos::COS_58_RAD
+  field    System.Single UtilsCos::COS_59_RAD
+  field    System.Single UtilsCos::COS_5_RAD
+  field    System.Single UtilsCos::COS_60_RAD
+  field    System.Single UtilsCos::COS_61_RAD
+  field    System.Single UtilsCos::COS_62_RAD
+  field    System.Single UtilsCos::COS_63_RAD
+  field    System.Single UtilsCos::COS_64_RAD
+  field    System.Single UtilsCos::COS_65_RAD
+  field    System.Single UtilsCos::COS_66_RAD
+  field    System.Single UtilsCos::COS_67_RAD
+  field    System.Single UtilsCos::COS_68_RAD
+  field    System.Single UtilsCos::COS_69_RAD
+  field    System.Single UtilsCos::COS_6_RAD
+  field    System.Single UtilsCos::COS_70_RAD
+  field    System.Single UtilsCos::COS_71_RAD
+  field    System.Single UtilsCos::COS_72_RAD
+  field    System.Single UtilsCos::COS_73_RAD
+  field    System.Single UtilsCos::COS_74_RAD
+  field    System.Single UtilsCos::COS_75_RAD
+  field    System.Single UtilsCos::COS_76_RAD
+  field    System.Single UtilsCos::COS_77_RAD
+  field    System.Single UtilsCos::COS_78_RAD
+  field    System.Single UtilsCos::COS_79_RAD
+  field    System.Single UtilsCos::COS_7_RAD
+  field    System.Single UtilsCos::COS_80_RAD
+  field    System.Single UtilsCos::COS_81_RAD
+  field    System.Single UtilsCos::COS_82_RAD
+  field    System.Single UtilsCos::COS_83_RAD
+  field    System.Single UtilsCos::COS_84_RAD
+  field    System.Single UtilsCos::COS_85_RAD
+  field    System.Single UtilsCos::COS_86_RAD
+  field    System.Single UtilsCos::COS_87_RAD
+  field    System.Single UtilsCos::COS_88_RAD
+  field    System.Single UtilsCos::COS_89_RAD
+  field    System.Single UtilsCos::COS_8_RAD
+  field    System.Single UtilsCos::COS_90_RAD
+  field    System.Single UtilsCos::COS_91_RAD
+  field    System.Single UtilsCos::COS_92_RAD
+  field    System.Single UtilsCos::COS_93_RAD
+  field    System.Single UtilsCos::COS_94_RAD
+  field    System.Single UtilsCos::COS_95_RAD
+  field    System.Single UtilsCos::COS_96_RAD
+  field    System.Single UtilsCos::COS_97_RAD
+  field    System.Single UtilsCos::COS_98_RAD
+  field    System.Single UtilsCos::COS_99_RAD
+  field    System.Single UtilsCos::COS_9_RAD
+
+class Validator : System.Object
+  field    System.String Validator::string_0
+
+class WildSpawnTypeExtension : System.Object
+  field    System.String WildSpawnTypeExtension::SCAV_ROLE_BOSS
+  field    System.String WildSpawnTypeExtension::SCAV_ROLE_FOLLOWER
+  field    System.String WildSpawnTypeExtension::SCAV_ROLE_SECTANT
+
+class WsBackendContract : System.Object
+  field    System.String WsBackendContract::CONFIRM_MESSAGE_KEY_WORD
+  field    System.String WsBackendContract::SEND_MESSAGE_KEY_WORD
+
+class ZigZagWayBuilder : System.Object
+  field    System.Single ZigZagWayBuilder::SDIST_TOO_CLOSE
