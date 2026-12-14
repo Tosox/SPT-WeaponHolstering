@@ -81,6 +81,9 @@ class EFT.Ballistics.BallisticsCalculatorConstants : System.Object
   field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::SPEED_PENETRATION_PENALTY
   field    System.Single EFT.Ballistics.BallisticsCalculatorConstants::SPEED_RICOCHET_PENALTY
 
+class EFT.BaseMovementState : System.Object
+  method   System.Void EFT.BaseMovementState::Enter(System.Boolean)
+
 class EFT.BotAmountExtensions : System.Object
   field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_EMPTY
   field    System.Int32 EFT.BotAmountExtensions::BOT_AMOUNT_HIGH
@@ -555,6 +558,12 @@ class EFT.InventoryLogic.Weapon : EFT.InventoryLogic.CompoundItem, EFT.Inventory
   field    System.String EFT.InventoryLogic.Weapon::WEAPON_CLASS_PISTOL
   method   EFT.InventoryLogic.Launcher EFT.InventoryLogic.Weapon::GetUnderbarrelWeapon()
 
+class EFT.JumpPlayerState : EFT.MovementState
+  field    System.Int32 EFT.JumpPlayerState::MaxFramesWithoutMotion
+  field    System.Single EFT.JumpPlayerState::MoveDirectionThreshold
+  field    System.Single EFT.JumpPlayerState::_skilledBoost
+  method   System.Void EFT.JumpPlayerState::Enter(System.Boolean)
+
 class EFT.LocalizationExtensions : System.Object
   method   System.String EFT.LocalizationExtensions::Localized(System.String,System.String)
 
@@ -570,6 +579,28 @@ class EFT.MenuBundles : System.Object
   field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_MARK_DEFAULT_BUNDLE_NAME
   field    System.String EFT.MenuBundles::HIDEOUT_CUSTOMIZATION_WALL_DEFAULT_BUNDLE_NAME
   field    System.String EFT.MenuBundles::MENU_PLAYER_BUNDLE_NAME
+
+class EFT.MovePlayerState : EFT.MovementState
+  field    System.Single EFT.MovePlayerState::SPRINT_POSE_THRESHOLD
+  method   System.Void EFT.MovePlayerState::Enter(System.Boolean)
+
+class EFT.MovementContext : System.Object, EFT.Vaulting.IVaultingContext
+  field    System.Single EFT.MovementContext::CC_CENTER_POSE_LEVEL_FOR_PRONE
+  field    System.Single EFT.MovementContext::CC_NORMAL_SLOPLE_LIMIT
+  field    System.Single EFT.MovementContext::CC_NORMAL_STEP_OFFSET
+  field    System.Single EFT.MovementContext::CC_PRONE_SLOPLE_LIMIT
+  field    System.Single EFT.MovementContext::CC_PRONE_STEP_OFFSET
+  field    System.Single EFT.MovementContext::COVERT_MOVEMENT_BLEND_RANGE
+  field    System.Single EFT.MovementContext::COVERT_MOVEMENT_THRESHOLD
+  field    System.Single EFT.MovementContext::GET_OFF_FROM_PLATFORM_COOLDOWN
+  field    System.Single EFT.MovementContext::HEIGHT_FOR_PRONE
+  field    System.Single EFT.MovementContext::HEIGHT_FROM_CROUCH
+  field    System.Single EFT.MovementContext::HEIGHT_TO_STAND
+  field    System.Single EFT.MovementContext::TIME_TO_STRAIGHTEN_UP
+
+class EFT.MovementState : EFT.BaseMovementState
+  field    EFT.MovementContext EFT.MovementState::MovementContext
+  method   System.Void EFT.MovementState::ApplyMotion(UnityEngine.Vector3&,System.Single)
 
 class EFT.MovingPlatforms.MovingPlatform : UnityEngine.MonoBehaviour, IPhysicsTrigger
 
@@ -619,6 +650,7 @@ class EFT.Player : UnityEngine.MonoBehaviour, EFT.IPlayer, EFT.IAddHandler, EFT.
   field    EFT.Player/EAnimatorMask EFT.Player::EnabledAnimatorsPlayerDefault
   field    EFT.Player/EAnimatorMask EFT.Player::EnabledAnimatorsSpiritDefault
   field    EFT.Player/EAnimatorMask EFT.Player::FastAnimatorMask
+  field    PhysicalBase EFT.Player::Physical
   field    System.Int32 EFT.Player::GRIP_CULL_DISTANCE
   field    System.Int32 EFT.Player::IK_CULL_DISTANCE
   field    System.Int32 EFT.Player::JUMP_DAMAGE
@@ -646,6 +678,7 @@ class EFT.Player : UnityEngine.MonoBehaviour, EFT.IPlayer, EFT.IAddHandler, EFT.
   method   System.Void EFT.Player::TryProceed(EFT.InventoryLogic.Item,Comfort.Common.Callback`1<EFT.IHandsController>,System.Boolean)
   property EFT.HealthSystem.IHealthController EFT.Player::HealthController()
   property EFT.InventoryLogic.InventoryController EFT.Player::InventoryController()
+  property EFT.MovementContext EFT.Player::MovementContext()
   property EFT.Player/AbstractHandsController EFT.Player::HandsController()
   property System.Boolean EFT.Player::IsYourPlayer()
 
@@ -779,6 +812,8 @@ class EFT.Utilities.GetDriveTypeUtility : System.Object
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::OPEN_EXISTING
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::PropertyStandardQuery
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::StorageDeviceSeekPenaltyProperty
+
+interface EFT.Vaulting.IVaultingContext
 
 class EFT.Weather.CloudinessTypeExtensions : System.Object
   field    System.Single EFT.Weather.CloudinessTypeExtensions::CLEAR_VALUE
@@ -942,6 +977,10 @@ class NonAllocLineCaster : System.Object
 class PerformanceTestLogger : System.Object
   field    System.String PerformanceTestLogger::string_0
 
+class PhysicalBase : System.Object
+  field    Stamina PhysicalBase::Stamina
+  field    System.Single PhysicalBase::MIN_STEP_SOUND
+
 class PhysicsExtensions : System.Object
   field    System.Int32 PhysicsExtensions::_linecastPreciseMaxIterations
   field    System.Single PhysicsExtensions::_linecastPreciseExtend
@@ -1019,6 +1058,11 @@ class SoundOcclusionObstacleChecker : System.Object
   field    System.Single SoundOcclusionObstacleChecker::MIN_WALL_HEIGHT
   field    System.Single SoundOcclusionObstacleChecker::MIN_WALL_WIDENESS
   field    System.Single SoundOcclusionObstacleChecker::SQR_MIN_DISTANCE_BETWEEN_OBSTACLES
+
+class Stamina : System.Object
+  field    System.Single Stamina::Current
+  field    System.Single Stamina::EXHAUSTED_THRESHOLD
+  method   System.Void Stamina::Process(System.Single)
 
 class StringBuilderExtension : System.Object
   field    System.Int32 StringBuilderExtension::DIGITS_RANGE
