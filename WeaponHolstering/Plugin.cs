@@ -15,7 +15,10 @@ namespace Tosox.WeaponHolstering
 
         private readonly ModulePatch[] _patches =
         [
-            new WeaponKeyPatch()
+            new WeaponKeyPatch(),
+            new MoveSpeedPatch(),
+            new StaminaDrainPatch(),
+            new JumpPatch()
         ];
 
         internal void Awake()

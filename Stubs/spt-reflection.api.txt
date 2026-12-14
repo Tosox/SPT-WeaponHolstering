@@ -21,6 +21,9 @@ class SPT.Reflection.Patching.ModulePatch : System.Object
   property System.Reflection.MethodBase SPT.Reflection.Patching.ModulePatch::TargetMethod()
   property System.String SPT.Reflection.Patching.ModulePatch::HarmonyId()
 
+class SPT.Reflection.Patching.PatchPostfixAttribute : System.Attribute
+  method   System.Void SPT.Reflection.Patching.PatchPostfixAttribute::.ctor()
+
 class SPT.Reflection.Patching.PatchPrefixAttribute : System.Attribute
   method   System.Void SPT.Reflection.Patching.PatchPrefixAttribute::.ctor()
 
