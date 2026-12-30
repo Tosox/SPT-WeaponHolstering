@@ -66,6 +66,7 @@ jobs:
       uses: softprops/action-gh-release@v3
       with:
         tag_name: ${{ env.TAG }}
+        target_commitish: ${{ github.sha }}
         name: ${{ env.TAG }}
         body: ${{ needs.metadata.outputs.changelog }}
         files: ${{ env.ZIP_NAME }}
