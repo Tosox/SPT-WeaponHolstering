@@ -10,7 +10,8 @@
 ## ✨ Features
 
 * Press the key of the weapon you are holding again to holster it
-* On weapons with an underbarrel launcher that key keeps toggling the launcher, use the holster key for those
+* On weapons with an underbarrel launcher hold the key instead, a normal press still toggles the launcher
+* Choose between press, double press and hold for both kinds of weapons
 * Optional holster key that puts the weapon away and brings the same one back on the next press
 * Small bonuses with empty hands: a bit faster movement and less stamina drain, plus an optional jump boost
 
@@ -25,7 +26,9 @@
 | Setting | Default | Description |
 | --- | --- | --- |
 | `Holster key` | None | Puts the weapon away; press again to bring it back |
-| `Holster with weapon key` | `true` | Pressing the key of the weapon already in hands puts it away, except for weapons with an underbarrel launcher |
+| `Weapon key` | `Press` | How the key of the weapon already in hands puts it away |
+| `Weapon key with launcher` | `Hold` | Same for weapons with an underbarrel launcher. Double press delays the launcher toggle a bit |
+| `Press time` | `0.3` | How long to hold the weapon key, or how fast to press it twice, in seconds |
 | `Movement speed` | `1.1` | Walk and sprint speed multiplier with empty hands |
 | `Stamina drain` | `0.85` | Stamina drain multiplier with empty hands, lower lets you run longer |
 | `Jump boost` | `1.0` | Jump strength multiplier with empty hands |

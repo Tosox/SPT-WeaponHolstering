@@ -16,6 +16,7 @@ namespace Tosox.WeaponHolstering
         private readonly ModulePatch[] _patches =
         [
             new WeaponKeyPatch(),
+            new LauncherTogglePatch(),
             new MoveSpeedPatch(),
             new StaminaDrainPatch(),
             new JumpPatch()
@@ -34,6 +35,8 @@ namespace Tosox.WeaponHolstering
 
         internal void Update()
         {
+            WeaponKey.Update();
+
             if (!KeyDown(Settings.HolsterKey.Value))
                 return;
 

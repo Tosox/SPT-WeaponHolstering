@@ -9,7 +9,9 @@ namespace Tosox.WeaponHolstering.Configuration
         private const string DebugSection = "3. Debug";
 
         internal static ConfigEntry<KeyboardShortcut> HolsterKey;
-        internal static ConfigEntry<bool> HolsterOnWeaponKey;
+        internal static ConfigEntry<WeaponKeyAction> WeaponKey;
+        internal static ConfigEntry<LauncherWeaponKeyAction> LauncherWeaponKey;
+        internal static ConfigEntry<float> PressTime;
 
         internal static ConfigEntry<float> MoveSpeed;
         internal static ConfigEntry<float> StaminaDrain;
@@ -23,9 +25,17 @@ namespace Tosox.WeaponHolstering.Configuration
                 new ConfigDescription("Puts the weapon away; press again to bring it back",
                     null, Order(0)));
 
-            HolsterOnWeaponKey = config.Bind(GeneralSection, "Holster with weapon key", true,
-                new ConfigDescription("Pressing the key of the weapon already in hands puts it away except for weapons with an underbarrel launcher",
+            WeaponKey = config.Bind(GeneralSection, "Weapon key", WeaponKeyAction.Press,
+                new ConfigDescription("How the key of the weapon already in hands puts it away",
                     null, Order(1)));
+
+            LauncherWeaponKey = config.Bind(GeneralSection, "Weapon key with launcher", LauncherWeaponKeyAction.Hold,
+                new ConfigDescription("Same for weapons with an underbarrel launcher. Double press delays the launcher toggle a bit",
+                    null, Order(2)));
+
+            PressTime = config.Bind(GeneralSection, "Press time", 0.3f,
+                new ConfigDescription("How long to hold the weapon key, or how fast to press it twice, in seconds",
+                    new AcceptableValueRange<float>(0.15f, 1f), Order(3, true)));
 
             MoveSpeed = config.Bind(BonusSection, "Movement speed", 1.1f,
                 new ConfigDescription("Walk and sprint speed multiplier with empty hands",
@@ -44,9 +54,9 @@ namespace Tosox.WeaponHolstering.Configuration
                     null, Order(0)));
         }
 
-        private static ConfigurationManagerAttributes Order(int position)
+        private static ConfigurationManagerAttributes Order(int position, bool advanced = false)
         {
-            return new ConfigurationManagerAttributes { Order = short.MaxValue - position };
+            return new ConfigurationManagerAttributes { Order = short.MaxValue - position, IsAdvanced = advanced };
         }
     }
 }
